@@ -196,7 +196,7 @@ const es: Dictionary = {
       {
         title: "BOT FEL · Automatización de facturación electrónica",
         description:
-          "Los negocios pequeños en Guatemala emiten sus facturas electrónicas a mano, una por una. BOT FEL automatiza ese proceso de principio a fin, sin intervención humana. Lo licencio a clientes bajo un modelo recurrente que también diseñé.",
+          "Los negocios en Guatemala tienen que descargar del portal de la SAT, una por una, las facturas electrónicas que les emiten sus proveedores. BOT FEL automatiza esa descarga de principio a fin, sin intervención humana.",
         tint: "sky",
         href: "https://www.setus.com.gt/es/bot-fel",
         linkLabel: "Ver proyecto",
@@ -420,7 +420,7 @@ const en: Dictionary = {
       {
         title: "BOT FEL · Electronic invoicing automation",
         description:
-          "Small businesses in Guatemala issue their electronic invoices by hand, one at a time. BOT FEL automates that process end to end, without human intervention. I license it to clients on a recurring model that I also designed.",
+          "Businesses in Guatemala have to download their suppliers' electronic invoices from the SAT portal one by one. BOT FEL automates that download end to end, without human intervention.",
         tint: "sky",
         href: "https://www.setus.com.gt/es/bot-fel",
         linkLabel: "View project",
