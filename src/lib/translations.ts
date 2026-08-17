@@ -146,7 +146,7 @@ const es: Dictionary = {
       {
         role: "Technical Lead & Co-founder",
         company: "Setus Technologies",
-        period: "Dic 2024 — Ago 2026",
+        period: "Abr 2025 — Ago 2026",
         bullets: [
           "Defino la arquitectura de los sistemas que entrega el equipo, los estándares de código y los plazos de cada release.",
           "Construyo ERPs a la medida, automatizaciones RPA, dashboards de BI y add-ons para SAP Business One vía DI API.",
@@ -157,7 +157,7 @@ const es: Dictionary = {
       {
         role: "Freelance Software Developer",
         company: "",
-        period: "Feb 2022 — Sep 2025",
+        period: "Mar 2022 — Feb 2025",
         bullets: [
           "Entregué soluciones a la medida a clientes de sectores distintos, entre aplicaciones web y bots de automatización.",
           "Manejé el ciclo completo por mi cuenta: alcance, desarrollo, entrega y soporte post-producción.",
@@ -166,7 +166,7 @@ const es: Dictionary = {
       {
         role: "Junior Frontend Developer",
         company: "Blautech",
-        period: "Jul 2021 — Ene 2022",
+        period: "Jul 2021 — Feb 2022",
         bullets: [
           "Armé automatizaciones sobre ELK Stack para monitoreo y análisis de logs.",
           "Desarrollé servicios backend en Python y Ruby, y bots de Telegram para la operación interna.",
@@ -175,7 +175,7 @@ const es: Dictionary = {
       {
         role: "Practicante de Informática",
         company: "Panifresh S.A.",
-        period: "Sep 2019 — Nov 2019",
+        period: "Sep 2019 — Dic 2019",
         bullets: [
           "Implementé reconocimiento óptico de caracteres para sistemas de seguridad y di soporte a los servidores de producción.",
         ],
@@ -370,7 +370,7 @@ const en: Dictionary = {
       {
         role: "Technical Lead & Co-founder",
         company: "Setus Technologies",
-        period: "Dec 2024 — Aug 2026",
+        period: "Apr 2025 — Aug 2026",
         bullets: [
           "I define the architecture for everything the team ships, our coding standards, and the timeline for each release.",
           "I build custom ERPs, RPA automations, BI dashboards, and SAP Business One add-ons via the DI API.",
@@ -381,7 +381,7 @@ const en: Dictionary = {
       {
         role: "Freelance Software Developer",
         company: "",
-        period: "Feb 2022 — Sep 2025",
+        period: "Mar 2022 — Feb 2025",
         bullets: [
           "Delivered custom solutions for clients across different industries, from web applications to automation bots.",
           "Owned the full cycle solo: scope, development, delivery, and post-launch support.",
@@ -390,7 +390,7 @@ const en: Dictionary = {
       {
         role: "Junior Frontend Developer",
         company: "Blautech",
-        period: "Jul 2021 — Jan 2022",
+        period: "Jul 2021 — Feb 2022",
         bullets: [
           "Built automations on the ELK Stack for log monitoring and analysis.",
           "Developed backend services in Python and Ruby, and Telegram bots for internal operations.",
@@ -399,7 +399,7 @@ const en: Dictionary = {
       {
         role: "IT Intern",
         company: "Panifresh S.A.",
-        period: "Sep 2019 — Nov 2019",
+        period: "Sep 2019 — Dec 2019",
         bullets: [
           "Implemented optical character recognition for security systems and supported production servers.",
         ],
